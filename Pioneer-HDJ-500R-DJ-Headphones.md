@@ -1,4 +1,4 @@
-# **Specifications:**
+## # **Specifications:**
 
 •	Headphones type: over-ear;
 •	Dimensions: 3.8 x 8.6 x 7.3 inches;
@@ -19,7 +19,7 @@ In general, by the [nature of music](https://soundcloud.com/natureofmusic), head
 
 Thanks to a clear mid-bass transmission, the headphones work the rhythm perfectly, and the middle frequencies are great; good vocal reproduction is ensured. We cannot say that the sound pattern with these headphones is three-dimensional, but it is quite consistent. But from the point of view of the drive and the energy with which the HDJ-500-R  reproduced [electronic music](https://en.wikipedia.org/wiki/Electronic_music), no complaints could be made against this model.
 
-# **Advantages and Disadvantages**
+## # **Advantages and Disadvantages**
 
 •   Removable cable.
 •   Included replacement cable and adapter.
