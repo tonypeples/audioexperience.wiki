@@ -1,10 +1,12 @@
-**## Specifications:**
+** Specifications:**
 
 •	Headphones type: over-ear;
 •	Dimensions: 3.8 x 8.6 x 7.3 inches;
 •	Weight: 15.2 ounces;
 •	Impedance: 45 Ohm;
 •	Connection: 3.5 mm jack.
+
+![](https://www.google.rs/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjCraGSk4fdAhXR-KQKHR40AlcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.musicshopellectrica.com%2Fpioneerdj%2Fdj-headphones%2Fpioneer-hdj-500-r-detail&psig=AOvVaw2zRWYuKvRfFx7lLLO7Gnrm&ust=1535250199178307)
 
 HDJ-500-R Headphones  from Pioneer is presented as a model for DJs, although at first glance they look like ordinary stereo headphones of a closed type. When you take a closer look, some features of these headphones are still detected; it is possible to rotate one of the cups by 90 degrees in order to hear the [surrounding sound](https://www.howtogeek.com/336009/how-do-surround-sound-bars-work/), as well as the ability to replace the connecting cable.
 
@@ -19,7 +21,7 @@ In general, by the [nature of music](https://soundcloud.com/natureofmusic), head
 
 Thanks to a clear mid-bass transmission, the headphones work the rhythm perfectly, and the middle frequencies are great; good vocal reproduction is ensured. We cannot say that the sound pattern with these headphones is three-dimensional, but it is quite consistent. But from the point of view of the drive and the energy with which the HDJ-500-R  reproduced [electronic music](https://en.wikipedia.org/wiki/Electronic_music), no complaints could be made against this model.
 
-**## Advantages and Disadvantages**
+** Advantages and Disadvantages**
 
 •   Removable cable.
 •   Included replacement cable and adapter.
